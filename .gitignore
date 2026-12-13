@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# mcp-terminal audit logs
+.mcp_terminal_audit*.jsonl
+
+# Supervisor review memos & static analysis outputs (never commit to main)
+REVIEW_TRACK_*.md
+static_analysis_semgrep_*/
